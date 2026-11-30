@@ -1,0 +1,2533 @@
+{
+ "alicja": {
+  "id": "alicja",
+  "plec": "K",
+  "imie": "Alicja",
+  "nazwisko": "Wróbel",
+  "wolacz": "Alicjo",
+  "opis": "Poznań, 38 lat, fizjoterapeutka, troje dzieci",
+  "docs": [
+   {
+    "id": "dowod",
+    "name": "mDowód",
+    "sub": "Dowód ważny do 09.09.2032",
+    "photo": 1,
+    "holder": "ALICJA WRÓBEL",
+    "line": "PESEL 88062204561",
+    "f": [
+     [
+      "PESEL",
+      "88062204561"
+     ],
+     [
+      "Data urodzenia",
+      "22.06.1988"
+     ],
+     [
+      "Dowód osobisty",
+      "CHK 418027"
+     ],
+     [
+      "Dowód ważny do",
+      "09.09.2032"
+     ]
+    ],
+    "rows": [
+     [
+      "Imię",
+      "Alicja"
+     ],
+     [
+      "Nazwisko",
+      "Wróbel"
+     ],
+     [
+      "PESEL",
+      "88062204561"
+     ],
+     [
+      "Data urodzenia",
+      "22.06.1988"
+     ],
+     [
+      "Dowód osobisty",
+      "CHK 418027, ważny do 09.09.2032"
+     ]
+    ]
+   },
+   {
+    "id": "kdr",
+    "name": "Karta Dużej Rodziny",
+    "sub": "Ważna bezterminowo",
+    "photo": 1,
+    "holder": "ALICJA WRÓBEL",
+    "line": "Nr KDR 2023/207 316",
+    "f": [
+     [
+      "Nr karty",
+      "2023/207 316"
+     ],
+     [
+      "Ważna",
+      "bezterminowo"
+     ],
+     [
+      "PESEL",
+      "88062204561"
+     ]
+    ],
+    "rows": [
+     [
+      "Posiadaczka",
+      "Alicja Wróbel"
+     ],
+     [
+      "PESEL",
+      "88062204561"
+     ],
+     [
+      "Numer karty",
+      "KDR 2023/207 316"
+     ],
+     [
+      "Ważna",
+      "bezterminowo (rodzic)"
+     ],
+     [
+      "Dzieci na karcie",
+      "Lena, Franek, Ida"
+     ]
+    ]
+   },
+   {
+    "id": "pj",
+    "name": "mPrawo jazdy",
+    "sub": "Kat. B, 2 pkt karne",
+    "photo": 1,
+    "holder": "ALICJA WRÓBEL",
+    "line": "Kategoria B, nr 04471/07/3064",
+    "f": [
+     [
+      "Kategorie",
+      "B"
+     ],
+     [
+      "Ważne do",
+      "17.08.2037"
+     ],
+     [
+      "Nr blankietu",
+      "04471/07/3064"
+     ],
+     [
+      "Punkty karne",
+      "2"
+     ]
+    ],
+    "rows": [
+     [
+      "Numer blankietu",
+      "04471/07/3064"
+     ],
+     [
+      "Kategorie",
+      "B"
+     ],
+     [
+      "Wydane",
+      "17.08.2007"
+     ],
+     [
+      "Ważne do",
+      "17.08.2037"
+     ],
+     [
+      "Punkty karne",
+      "2"
+     ]
+    ]
+   },
+   {
+    "id": "auto",
+    "name": "Moje pojazdy",
+    "sub": "Kia Ceed kombi, PO 7LM31",
+    "plate": "PO 7LM31",
+    "model": "Kia Ceed kombi",
+    "kolor": "szary",
+    "holder": "KIA CEED SW 1.5 T-GDI",
+    "who": "Kia Ceed SW 1.5 T-GDI",
+    "line": "OC do 27.10.2026, badanie do 03.05.2027",
+    "f": [
+     [
+      "OC do",
+      "27.10.2026"
+     ],
+     [
+      "Badanie do",
+      "03.05.2027"
+     ]
+    ],
+    "rows": [
+     [
+      "Pojazd",
+      "Kia Ceed SW 1.5 T-GDI, 2022"
+     ],
+     [
+      "Nr rejestracyjny",
+      "PO 7LM31"
+     ],
+     [
+      "Kolor",
+      "szary"
+     ],
+     [
+      "OC",
+      "TU Lechia, do 27.10.2026"
+     ],
+     [
+      "Badanie techniczne",
+      "do 03.05.2027"
+     ],
+     [
+      "Ostatni odczyt licznika",
+      "47 820 km"
+     ]
+    ],
+    "alert": "OC za 9 dni"
+   }
+  ],
+  "tiles": [
+   {
+    "i": "car",
+    "h": "OC Kii kończy się 27.10",
+    "d": "Za 9 dni",
+    "k": "oc",
+    "u": 1,
+    "s": "TU Lechia, PO 7LM31. Sprawdź, czy polisa odnowi się sama",
+    "q": "Kiedy kończy się OC Kii?"
+   },
+   {
+    "i": "mail",
+    "h": "Deklaracja za odpady",
+    "d": "Korekta do 28.10",
+    "k": "letter",
+    "u": 1,
+    "s": "Urząd prosi o nową deklarację po narodzinach Idy",
+    "q": "Co jest w piśmie o odpadach?"
+   },
+   {
+    "i": "coin",
+    "h": "Opłata za odpady",
+    "d": "180 zł do 31.10",
+    "k": "pay",
+    "s": "IV kwartał 2026, Miasto Poznań",
+    "q": "Chcę zapłacić za odpady"
+   }
+  ],
+  "moje": {
+   "imie_nazwisko": "Alicja Wróbel",
+   "data_urodzenia": "22.06.1988",
+   "pesel": "88062204561",
+   "dowod": "CHK 418027, ważny do 09.09.2032",
+   "nr_dowodu": "CHK 418027",
+   "pelnoletnosc": "tak, ukończone 18 lat",
+   "prawo_jazdy": "kat. B, ważne do 17.08.2037",
+   "pojazd": "Kia Ceed, PO 7LM31",
+   "pojazd_model": "Kia Ceed",
+   "pojazd_kolor": "szary",
+   "oc": "TU Lechia, polisa LC 5520 0187 3341",
+   "adres": "ul. Jeżynowa 9, Poznań"
+  },
+  "sugg": [],
+  "ask": {},
+  "dane": {
+   "urodz": "22.06.1988, Gniezno",
+   "obyw": "polskie",
+   "stan": "zamężna",
+   "rodzice": "Grażyna, Leszek",
+   "zamel": "ul. Jeżynowa 9, 60-118 Poznań",
+   "zamelOd": "14.05.2019",
+   "tel": "+48 512 ••• 806",
+   "mail": "alicja.wrobel@•••.pl",
+   "pasz": "EK 2209174, ważny do 03.07.2031"
+  },
+  "platnosci": [
+   [
+    "06.10",
+    "Opłata za dowód dla Idy",
+    "0,00 zł",
+    "EP/2026/7 330 418"
+   ],
+   [
+    "14.08",
+    "Opłata za odpady, III kwartał",
+    "150,00 zł",
+    "EP/2026/5 918 240"
+   ],
+   [
+    "02.06",
+    "Mandat: prędkość +11 km/h",
+    "100,00 zł",
+    "EP/2026/4 107 552"
+   ]
+  ],
+  "sc": {
+   "urzad": "Urząd Miasta Poznania, Centrum Obsługi Mieszkańców",
+   "miasto": "Poznań",
+   "miejsce": "ul. Libelta 16/20, Poznań",
+   "partner": "Paweł Wróbel",
+   "szpital": "Szpital Miejski im. F. Raszei, Poznań",
+   "nazw": [
+    "Wróbel",
+    "Wróbel"
+   ],
+   "letter": {
+    "info": {
+     "icon": "mail",
+     "title": "Wezwanie do złożenia nowej deklaracji",
+     "source": "e-Doręczenia, Urząd Miasta Poznania, Wydział Gospodarki Komunalnej, odebrane 14.10",
+     "body": "W rejestrze PESEL pod Twoim adresem jest teraz 5 osób, a w deklaracji o opłacie za odpady wpisane są 4. Urząd prosi o nową deklarację w ciągu <b>14 dni</b>, czyli do 28.10. Od listopada opłata wzrośnie z 150 zł do 180 zł za kwartał."
+    },
+    "say": "Deklarację mogę wypełnić za Ciebie: 5 osób, ten sam adres, opłata od 01.10.2026. Wysłać?",
+    "draft": "W odpowiedzi na wezwanie z dnia 13.10.2026 składam nową deklarację o wysokości opłaty za gospodarowanie odpadami dla nieruchomości przy ul. Jeżynowej 9. Liczba mieszkańców: 5 (od 01.10.2026, w związku z narodzinami córki).<br><br>Załącznik: deklaracja DO-1.",
+    "to": "Urząd Miasta Poznania, Wydział Gospodarki Komunalnej",
+    "att": "Deklaracja DO-1 (PDF)"
+   },
+   "oc": {
+    "title": "OC: Kia Ceed, PO 7LM31",
+    "rows": [
+     [
+      "Ubezpieczyciel",
+      "TU Lechia"
+     ],
+     [
+      "Koniec okresu",
+      "27.10.2026"
+     ],
+     [
+      "Badanie techniczne",
+      "do 03.05.2027"
+     ]
+    ],
+    "note": "Ta polisa była kupiona przez internet i nie odnowi się sama. Bez nowej umowy od 28.10 auto będzie bez OC.",
+    "remind": "24.10.2026"
+   },
+   "pay": [
+    {
+     "m": "odpad|smiec",
+     "title": "Opłata za odpady",
+     "source": "ePłatności, Miasto Poznań",
+     "rows": [
+      [
+       "Okres",
+       "IV kwartał 2026"
+      ],
+      [
+       "Kwota",
+       "180,00 zł"
+      ],
+      [
+       "Termin",
+       "31.10.2026"
+      ],
+      [
+       "Płatność",
+       "BLIK"
+      ]
+     ],
+     "kwota": "180 zł"
+    }
+   ],
+   "punkty": {
+    "rows": [
+     [
+      "Wykroczenie",
+      "prędkość +11 km/h, 28.05.2026"
+     ],
+     [
+      "Punkty",
+      "2"
+     ],
+     [
+      "Wygasają",
+      "02.06.2027"
+     ],
+     [
+      "Limit",
+      "24 pkt"
+     ]
+    ],
+    "n": 2,
+    "note": "Punkty znikną rok po zapłaceniu mandatu.",
+    "wyk": "Przekroczenie prędkości o 11 km/h",
+    "data": "28.05.2026",
+    "wyg": "02.06.2027",
+    "gdzie": "ul. Grunwaldzka, Poznań"
+   }
+  },
+  "status": "Dwie sprawy wymagają uwagi w tym tygodniu: OC Kii i deklaracja za odpady.",
+  "toku": [
+   {
+    "id": "dowida",
+    "t": "Dowód osobisty dla Idy",
+    "s": "Urząd Miasta Poznania",
+    "k": "dokument",
+    "eta": "Odbiór ok. 03.11",
+    "steps": [
+     [
+      "Wniosek w aplikacji",
+      "06.10",
+      2
+     ],
+     [
+      "Zdjęcie przyjęte",
+      "06.10",
+      2
+     ],
+     [
+      "Produkcja dowodu",
+      "od 12.10",
+      1
+     ],
+     [
+      "Do odbioru przy ul. Libelta",
+      "ok. 03.11",
+      0
+     ]
+    ],
+    "note": "Dowód dla dziecka do 5 lat jest ważny 5 lat i nie ma odcisków palców. Przy odbiorze Ida nie musi być obecna."
+   },
+   {
+    "id": "kdrida",
+    "t": "Ida na Karcie Dużej Rodziny",
+    "s": "Urząd Miasta Poznania",
+    "k": "rodzina",
+    "eta": "Karta w drodze",
+    "steps": [
+     [
+      "Wniosek o dopisanie",
+      "29.09",
+      2
+     ],
+     [
+      "Decyzja",
+      "08.10",
+      2
+     ],
+     [
+      "mKDR Idy w aplikacji",
+      "08.10",
+      2
+     ],
+     [
+      "Karta plastikowa",
+      "wysłana pocztą",
+      1
+     ]
+    ],
+    "note": "Ida jest już na karcie w aplikacji. Plastikowa karta przyjdzie listem poleconym."
+   }
+  ],
+  "os": [
+   [
+    "24.10.2026",
+    "Przypomnienie o OC Kii",
+    "Zostały 3 dni na nową polisę",
+    "pojazd",
+    "Kiedy kończy się OC Kii?"
+   ],
+   [
+    "27.10.2026",
+    "Koniec OC Kii",
+    "TU Lechia, PO 7LM31",
+    "pojazd",
+    "Kiedy kończy się OC Kii?"
+   ],
+   [
+    "28.10.2026",
+    "Nowa deklaracja za odpady",
+    "Urząd Miasta Poznania",
+    "mieszkanie",
+    "Co jest w piśmie o odpadach?"
+   ],
+   [
+    "31.10.2026",
+    "Opłata za odpady",
+    "IV kwartał, 180 zł",
+    "podatki",
+    "Chcę zapłacić za odpady"
+   ],
+   [
+    "03.11.2026",
+    "Dowód Idy do odbioru",
+    "Szacunkowo, ul. Libelta 16/20",
+    "rodzina",
+    "@toku:dowida"
+   ],
+   [
+    "19.11.2026",
+    "Szczepienie Idy",
+    "Przychodnia Rodzinna Łazarz, 9:40",
+    "zdrowie",
+    "Jakie szczepienia czekają Idę?"
+   ],
+   [
+    "03.05.2027",
+    "Badanie techniczne Kii",
+    "Stacja kontroli pojazdów",
+    "pojazd",
+    "Do kiedy jest ważne badanie auta?"
+   ]
+  ],
+  "rodzina": [
+   {
+    "id": "pawel",
+    "imie": "Paweł",
+    "rel": "mąż",
+    "wiek": 40,
+    "kol": "#2563EB",
+    "info": "Współwłaściciel Kii, wspólne konto na opłaty za dom",
+    "docs": [
+     [
+      "Wspólna sprawa",
+      "Opłata za odpady, 180 zł do 31.10",
+      "warn"
+     ]
+    ],
+    "akcje": [
+     [
+      "Zapłać za odpady",
+      "Chcę zapłacić za odpady"
+     ]
+    ]
+   },
+   {
+    "id": "lena",
+    "imie": "Lena",
+    "rel": "córka",
+    "wiek": 12,
+    "kol": "#DC143C",
+    "info": "Szkoła Podstawowa nr 41, klasa 6a",
+    "docs": [
+     [
+      "mLegitymacja szkolna",
+      "ważna do 30.09.2027",
+      "ok"
+     ],
+     [
+      "Paszport",
+      "ważny do 11.07.2029",
+      "ok"
+     ],
+     [
+      "PESEL",
+      "14281907326",
+      ""
+     ]
+    ],
+    "akcje": [
+     [
+      "Recepty Leny",
+      "Pokaż recepty"
+     ]
+    ]
+   },
+   {
+    "id": "franek",
+    "imie": "Franek",
+    "rel": "syn",
+    "wiek": 8,
+    "kol": "#0E9F6E",
+    "info": "Szkoła Podstawowa nr 41, klasa 2c",
+    "docs": [
+     [
+      "mLegitymacja szkolna",
+      "ważna do 30.09.2027",
+      "ok"
+     ],
+     [
+      "Dowód osobisty dziecka",
+      "ważny do 21.04.2029",
+      "ok"
+     ]
+    ],
+    "akcje": [
+     [
+      "Szczepienia Franka",
+      "Jakie szczepienia czekają Franka?"
+     ]
+    ]
+   },
+   {
+    "id": "ida",
+    "imie": "Ida",
+    "rel": "córka",
+    "wiek": 0,
+    "kol": "#8B3FD9",
+    "info": "Urodzona 30.08.2026",
+    "docs": [
+     [
+      "Dowód osobisty dziecka",
+      "w produkcji, odbiór ok. 03.11",
+      "prog"
+     ],
+     [
+      "Karta Dużej Rodziny",
+      "dopisana 08.10",
+      "ok"
+     ],
+     [
+      "Szczepienia (IKP)",
+      "następne 19.11",
+      ""
+     ]
+    ],
+    "akcje": [
+     [
+      "Status dowodu Idy",
+      "@toku:dowida"
+     ]
+    ]
+   }
+  ],
+  "priv": {
+   "pesel": false,
+   "log": [
+    {
+     "id": "p1",
+     "kiedy": "Dziś, 06:58",
+     "kto": "Kasa Pożyczek Rumak sp. z o.o.",
+     "typ": "alert",
+     "co": "Sprawdzenie PESEL przy wniosku o pożyczkę na 4 000 zł",
+     "dane": [
+      "PESEL",
+      "Imię i nazwisko"
+     ],
+     "jak": "Rejestr zastrzeżeń PESEL: Twój numer nie jest zastrzeżony, więc firma dostała odpowiedź."
+    },
+    {
+     "id": "p2",
+     "kiedy": "Wczoraj, 17:10",
+     "kto": "Wypożyczalnia rowerów cargo, Rynek Łazarski",
+     "typ": "ty",
+     "co": "Potwierdzenie tożsamości przy wypożyczeniu",
+     "dane": [
+      "Imię i nazwisko",
+      "Zdjęcie"
+     ],
+     "jak": "Pokazałaś kod QR. Wypożyczalnia nie zobaczyła PESEL ani adresu."
+    },
+    {
+     "id": "p3",
+     "kiedy": "13.10, 08:05",
+     "kto": "Przychodnia Rodzinna Łazarz",
+     "typ": "urzad",
+     "co": "Sprawdzenie ubezpieczenia przy rejestracji Idy",
+     "dane": [
+      "PESEL",
+      "Ubezpieczenie zdrowotne"
+     ],
+     "jak": "Automatycznie w systemie eWUŚ."
+    },
+    {
+     "id": "p4",
+     "kiedy": "07.10, 12:44",
+     "kto": "TU Lechia S.A.",
+     "typ": "firma",
+     "co": "Kalkulacja nowej składki OC",
+     "dane": [
+      "Dane pojazdu PO 7LM31",
+      "Historia szkód"
+     ],
+     "jak": "Na podstawie zgody udzielonej przy zakupie polisy."
+    },
+    {
+     "id": "p5",
+     "kiedy": "28.05, 16:20",
+     "kto": "Komenda Miejska Policji w Poznaniu",
+     "typ": "urzad",
+     "co": "Kontrola prędkości, ul. Grunwaldzka",
+     "dane": [
+      "Prawo jazdy",
+      "Pojazd PO 7LM31"
+     ],
+     "jak": "Funkcjonariusz sprawdził dane w CEPiK podczas kontroli."
+    }
+   ],
+   "zgody": [
+    [
+     "TU Lechia S.A.",
+     "Dane pojazdu PO 7LM31 do wyliczenia składki",
+     "do 27.10.2026"
+    ],
+    [
+     "Szkoła Podstawowa nr 41",
+     "Dane Leny i Franka: imię, nazwisko, PESEL",
+     "do 31.08.2027"
+    ],
+    [
+     "Bank Lechicki S.A.",
+     "Aktualizacja adresu",
+     "bezterminowo"
+    ]
+   ]
+  },
+  "skrzynka": [
+   {
+    "id": "m1",
+    "od": "Urząd Miasta Poznania",
+    "t": "Wezwanie do złożenia nowej deklaracji",
+    "kiedy": "14.10",
+    "nowe": 1,
+    "pilne": "Odpowiedź do 28.10",
+    "k": "mieszkanie",
+    "skrot": [
+     "W deklaracji za odpady są 4 osoby, a pod Twoim adresem mieszka już 5.",
+     "Trzeba złożyć nową deklarację do 28.10.",
+     "Opłata od listopada: 180 zł za kwartał."
+    ],
+    "q": "Co jest w piśmie o odpadach?"
+   },
+   {
+    "id": "m2",
+    "od": "Urząd Miasta Poznania",
+    "t": "Decyzja: Ida na Karcie Dużej Rodziny",
+    "kiedy": "08.10",
+    "k": "rodzina",
+    "skrot": [
+     "Ida została dopisana do Karty Dużej Rodziny.",
+     "Karta jest już w aplikacji, plastikową wyślemy pocztą."
+    ],
+    "q": "@toku:kdrida"
+   },
+   {
+    "id": "m3",
+    "od": "Urząd Miasta Poznania",
+    "t": "Wniosek o dowód dla Idy przyjęty",
+    "kiedy": "06.10",
+    "k": "rodzina",
+    "skrot": [
+     "Wniosek o dowód osobisty dla Idy Wróbel trafił do urzędu.",
+     "Dowód będzie gotowy w ciągu około miesiąca."
+    ],
+    "q": "@toku:dowida"
+   }
+  ],
+  "rcb": [
+   [
+    "Dziś, 07:30",
+    "IMGW: gęsta mgła",
+    "Wielkopolska. Widoczność poniżej 200 m do 11:00. Zwolnij i włącz światła przeciwmgłowe.",
+    1
+   ],
+   [
+    "16.10, 15:05",
+    "Utrudnienia w ruchu",
+    "Poznań: remont torowiska na ul. Głogowskiej do 25.10. Tramwaje jeżdżą objazdem.",
+    0
+   ],
+   [
+    "01.10, 10:00",
+    "Test syren alarmowych",
+    "Poznań, 03.10 o 12:00. To ćwiczenie, nie musisz nic robić.",
+    0
+   ]
+  ]
+ },
+ "rafal": {
+  "id": "rafal",
+  "plec": "M",
+  "imie": "Rafał",
+  "nazwisko": "Sikora",
+  "wolacz": "Rafale",
+  "opis": "Łódź, 46 lat, prowadzi warsztat samochodowy",
+  "docs": [
+   {
+    "id": "dowod",
+    "name": "mDowód",
+    "sub": "Dowód ważny do 28.02.2031",
+    "photo": 1,
+    "holder": "RAFAŁ SIKORA",
+    "line": "PESEL 80041509873",
+    "f": [
+     [
+      "PESEL",
+      "80041509873"
+     ],
+     [
+      "Data urodzenia",
+      "15.04.1980"
+     ],
+     [
+      "Dowód osobisty",
+      "CMR 662140"
+     ],
+     [
+      "Dowód ważny do",
+      "28.02.2031"
+     ]
+    ],
+    "rows": [
+     [
+      "Imię",
+      "Rafał"
+     ],
+     [
+      "Nazwisko",
+      "Sikora"
+     ],
+     [
+      "PESEL",
+      "80041509873"
+     ],
+     [
+      "Data urodzenia",
+      "15.04.1980"
+     ],
+     [
+      "Dowód osobisty",
+      "CMR 662140, ważny do 28.02.2031"
+     ]
+    ]
+   },
+   {
+    "id": "pj",
+    "name": "mPrawo jazdy",
+    "sub": "Kat. A, B, bez punktów",
+    "photo": 1,
+    "holder": "RAFAŁ SIKORA",
+    "line": "Kategorie A, B, nr 02218/98/1012",
+    "f": [
+     [
+      "Kategorie",
+      "A, B"
+     ],
+     [
+      "Ważne do",
+      "bezterminowo"
+     ],
+     [
+      "Nr blankietu",
+      "02218/98/1012"
+     ],
+     [
+      "Punkty karne",
+      "0"
+     ]
+    ],
+    "rows": [
+     [
+      "Numer blankietu",
+      "02218/98/1012"
+     ],
+     [
+      "Kategorie",
+      "A, B"
+     ],
+     [
+      "Wydane",
+      "12.06.1998"
+     ],
+     [
+      "Ważne do",
+      "bezterminowo"
+     ],
+     [
+      "Punkty karne",
+      "0"
+     ]
+    ]
+   },
+   {
+    "id": "auto",
+    "name": "Moje pojazdy",
+    "sub": "Mazda 6 i Ford Transit",
+    "plate": "EL 3R905",
+    "model": "Mazda 6 kombi",
+    "kolor": "granatowy",
+    "holder": "MAZDA 6 KOMBI 2.0 SKYACTIV-G",
+    "who": "Mazda 6 kombi 2.0 Skyactiv-G",
+    "line": "2 pojazdy, OC Transita do 02.11.2026",
+    "f": [
+     [
+      "OC do",
+      "11.04.2027"
+     ],
+     [
+      "Badanie do",
+      "19.03.2027"
+     ]
+    ],
+    "rows": [
+     [
+      "Pojazd",
+      "Mazda 6 kombi 2.0 Skyactiv-G, 2019"
+     ],
+     [
+      "Nr rejestracyjny",
+      "EL 3R905"
+     ],
+     [
+      "Kolor",
+      "granatowy"
+     ],
+     [
+      "OC",
+      "TU Kaszuby, do 11.04.2027"
+     ],
+     [
+      "Badanie techniczne",
+      "do 19.03.2027"
+     ],
+     [
+      "Ostatni odczyt licznika",
+      "121 640 km"
+     ]
+    ],
+    "alert": "OC Transita za 15 dni",
+    "more": [
+     {
+      "plate": "EL 9W114",
+      "model": "Ford Transit Custom",
+      "kolor": "biały"
+     }
+    ]
+   }
+  ],
+  "tiles": [
+   {
+    "i": "mail",
+    "h": "Niedopłata składki zdrowotnej",
+    "d": "Wyjaśnij do 30.10",
+    "k": "letter",
+    "u": 1,
+    "s": "ZUS: 118,40 zł za wrzesień",
+    "q": "Co jest w piśmie z ZUS?"
+   },
+   {
+    "i": "car",
+    "h": "OC Transita kończy się 02.11",
+    "d": "Za 15 dni",
+    "k": "oc",
+    "u": 1,
+    "s": "Auto w leasingu, polisę odnawia leasingodawca",
+    "q": "Kończy się OC Transita, co mam zrobić?"
+   },
+   {
+    "i": "coin",
+    "h": "Składki do ZUS za październik",
+    "d": "1 982 zł do 20.11",
+    "k": "pay",
+    "s": "Społeczne i zdrowotna, jedna płatność",
+    "q": "Ile mam do zapłaty w ZUS?"
+   },
+   {
+    "i": "coin",
+    "h": "Podatek od nieruchomości",
+    "d": "1 240 zł do 16.11",
+    "k": "pay",
+    "s": "Hala warsztatu, ul. Kurczaki 88",
+    "q": "Zapłać podatek od nieruchomości"
+   }
+  ],
+  "moje": {
+   "imie_nazwisko": "Rafał Sikora",
+   "data_urodzenia": "15.04.1980",
+   "pesel": "80041509873",
+   "dowod": "CMR 662140, ważny do 28.02.2031",
+   "nr_dowodu": "CMR 662140",
+   "pelnoletnosc": "tak, ukończone 18 lat",
+   "prawo_jazdy": "kat. A, B, bezterminowe",
+   "pojazd": "Mazda 6, EL 3R905",
+   "pojazd_model": "Mazda 6",
+   "pojazd_kolor": "granatowy",
+   "oc": "TU Kaszuby, polisa KS/2026/104 772",
+   "adres": "ul. Rzgowska 211 m. 4, Łódź"
+  },
+  "sugg": [],
+  "ask": {},
+  "dane": {
+   "urodz": "15.04.1980, Łódź",
+   "obyw": "polskie",
+   "stan": "żonaty",
+   "rodzice": "Danuta, Ryszard",
+   "zamel": "ul. Rzgowska 211 m. 4, 93-338 Łódź",
+   "zamelOd": "01.08.2009",
+   "tel": "+48 691 ••• 230",
+   "mail": "warsztat.sikora@•••.pl",
+   "pasz": "EL 7781204, ważny do 19.05.2033"
+  },
+  "platnosci": [
+   [
+    "20.10",
+    "Składki ZUS za wrzesień",
+    "1 863,66 zł",
+    "EP/2026/7 512 908"
+   ],
+   [
+    "15.09",
+    "Podatek od nieruchomości, III rata",
+    "1 240,00 zł",
+    "EP/2026/6 640 115"
+   ],
+   [
+    "31.08",
+    "Opłata ewidencyjna za rejestrację przyczepy",
+    "0,50 zł",
+    "EP/2026/6 118 004"
+   ]
+  ],
+  "sc": {
+   "urzad": "Urząd Miasta Łodzi, Delegatura Górna",
+   "miasto": "Łódź",
+   "miejsce": "al. Politechniki 32, Łódź",
+   "partner": "Katarzyna Sikora",
+   "szpital": "Szpital im. M. Kopernika, Łódź",
+   "nazw": [
+    "Sikora",
+    "Sikora"
+   ],
+   "letter": {
+    "info": {
+     "icon": "mail",
+     "title": "Zawiadomienie o niedopłacie składki zdrowotnej",
+     "source": "e-Doręczenia, ZUS Oddział w Łodzi, odebrane 16.10",
+     "body": "Za wrzesień 2026 r. wpłynęło 118,40 zł mniej, niż wynika z Twojej deklaracji. Przy skali podatkowej składka to 9% dochodu z poprzedniego miesiąca. Wyjaśnij różnicę albo dopłać ją do <b>30.10</b>, żeby ZUS nie naliczył odsetek."
+    },
+    "say": "W deklaracji za wrzesień wpisany jest dochód z sierpnia przed odliczeniem faktury za podnośnik. Mogę przygotować korektę i dopłatę.",
+    "draft": "W odpowiedzi na zawiadomienie z dnia 15.10.2026 wyjaśniam, że w deklaracji za wrzesień 2026 r. podałem dochód bez kosztu zakupu podnośnika (faktura FV 08/2026/311). Składam korektę deklaracji. Różnicę 118,40 zł wpłaciłem dziś.<br><br>Załączniki: korekta deklaracji, potwierdzenie wpłaty.",
+    "to": "ZUS Oddział w Łodzi",
+    "att": "Korekta deklaracji i potwierdzenie wpłaty (PDF)"
+   },
+   "oc": {
+    "title": "OC: Ford Transit Custom, EL 9W114",
+    "rows": [
+     [
+      "Ubezpieczyciel",
+      "TU Kaszuby"
+     ],
+     [
+      "Koniec okresu",
+      "02.11.2026"
+     ],
+     [
+      "Badanie techniczne",
+      "do 14.09.2027"
+     ]
+    ],
+    "note": "Ford jest w leasingu, więc nową polisę zwykle kupuje leasingodawca i dolicza ją do raty.",
+    "remind": "28.10.2026"
+   },
+   "pay": [
+    {
+     "m": "zus|sklad",
+     "title": "Składki do ZUS za październik",
+     "source": "ePłatności, Zakład Ubezpieczeń Społecznych",
+     "rows": [
+      [
+       "Okres",
+       "10.2026"
+      ],
+      [
+       "Kwota",
+       "1 982,10 zł"
+      ],
+      [
+       "Termin",
+       "20.11.2026"
+      ],
+      [
+       "Płatność",
+       "przelew z konta firmowego"
+      ]
+     ],
+     "kwota": "1 982 zł"
+    },
+    {
+     "m": "podat|nieruch",
+     "title": "Podatek od nieruchomości",
+     "source": "ePłatności, Urząd Miasta Łodzi",
+     "rows": [
+      [
+       "Przedmiot",
+       "hala warsztatu, ul. Kurczaki 88"
+      ],
+      [
+       "Rata",
+       "IV, 2026"
+      ],
+      [
+       "Kwota",
+       "1 240,00 zł"
+      ],
+      [
+       "Termin",
+       "16.11.2026"
+      ]
+     ],
+     "kwota": "1 240 zł"
+    }
+   ],
+   "punkty": {
+    "rows": [
+     [
+      "Punkty",
+      "0"
+     ],
+     [
+      "Limit",
+      "24 pkt"
+     ]
+    ],
+    "n": 0,
+    "note": "Nie masz punktów karnych. Tak trzymaj."
+   }
+  },
+  "status": "ZUS czeka na wyjaśnienie do 30.10. Reszta jest pod kontrolą.",
+  "toku": [
+   {
+    "id": "ceidg",
+    "t": "Nowy adres warsztatu w CEIDG",
+    "s": "Ministerstwo Rozwoju i Technologii",
+    "k": "praca",
+    "eta": "Zaktualizowane",
+    "steps": [
+     [
+      "Wniosek w aplikacji",
+      "05.10",
+      2
+     ],
+     [
+      "Przekazanie do ZUS, US i GUS",
+      "05.10",
+      2
+     ],
+     [
+      "Nowy adres w rejestrze",
+      "06.10",
+      2
+     ]
+    ],
+    "note": "Nie musisz osobno zawiadamiać urzędu skarbowego ani ZUS. Dane trafiły tam same."
+   },
+   {
+    "id": "zwrot",
+    "t": "Zwrot nadpłaty podatku",
+    "s": "Urząd Skarbowy Łódź-Górna",
+    "k": "podatki",
+    "eta": "Do 30.10",
+    "steps": [
+     [
+      "Korekta zeznania",
+      "29.09",
+      2
+     ],
+     [
+      "Sprawdzenie w urzędzie",
+      "w toku",
+      1
+     ],
+     [
+      "Przelew 640 zł",
+      "do 30.10",
+      0
+     ]
+    ],
+    "note": "Pieniądze wrócą na konto firmowe podane w zeznaniu."
+   }
+  ],
+  "os": [
+   [
+    "28.10.2026",
+    "Przypomnienie o OC Transita",
+    "Zapytaj leasingodawcę o nową polisę",
+    "pojazd",
+    "Kończy się OC Transita, co mam zrobić?"
+   ],
+   [
+    "30.10.2026",
+    "Wyjaśnienie do ZUS",
+    "Niedopłata 118,40 zł",
+    "praca",
+    "Co jest w piśmie z ZUS?"
+   ],
+   [
+    "30.10.2026",
+    "Zwrot nadpłaty podatku",
+    "640 zł na konto firmowe",
+    "podatki",
+    "@toku:zwrot"
+   ],
+   [
+    "02.11.2026",
+    "Koniec OC Transita",
+    "TU Kaszuby, EL 9W114",
+    "pojazd",
+    "Kończy się OC Transita, co mam zrobić?"
+   ],
+   [
+    "16.11.2026",
+    "Podatek od nieruchomości",
+    "IV rata, 1 240 zł",
+    "podatki",
+    "Zapłać podatek od nieruchomości"
+   ],
+   [
+    "20.11.2026",
+    "Składki ZUS",
+    "Za październik, 1 982 zł",
+    "praca",
+    "Ile mam do zapłaty w ZUS?"
+   ],
+   [
+    "27.12.2026",
+    "Wyjazd do Tajlandii",
+    "Sprawdź paszport Neli",
+    "rodzina",
+    "Wyjazd na wakacje"
+   ],
+   [
+    "19.03.2027",
+    "Badanie techniczne Mazdy",
+    "Stacja kontroli pojazdów",
+    "pojazd",
+    "Do kiedy jest ważne badanie auta?"
+   ]
+  ],
+  "rodzina": [
+   {
+    "id": "kasia",
+    "imie": "Katarzyna",
+    "rel": "żona",
+    "wiek": 44,
+    "kol": "#2563EB",
+    "info": "Prowadzi księgowość warsztatu",
+    "docs": [
+     [
+      "Pełnomocnictwo w CEIDG",
+      "do spraw firmy",
+      "ok"
+     ]
+    ],
+    "akcje": [
+     [
+      "Składki ZUS",
+      "Ile mam do zapłaty w ZUS?"
+     ]
+    ]
+   },
+   {
+    "id": "szymon",
+    "imie": "Szymon",
+    "rel": "syn",
+    "wiek": 15,
+    "kol": "#0E9F6E",
+    "info": "Technikum Samochodowe nr 9, klasa 1",
+    "docs": [
+     [
+      "mLegitymacja szkolna",
+      "ważna do 30.09.2027",
+      "ok"
+     ],
+     [
+      "Paszport",
+      "ważny do 02.08.2030",
+      "ok"
+     ],
+     [
+      "Karta rowerowa",
+      "od 2022",
+      "ok"
+     ]
+    ],
+    "akcje": [
+     [
+      "Recepty Szymona",
+      "Pokaż recepty"
+     ]
+    ]
+   },
+   {
+    "id": "nela",
+    "imie": "Nela",
+    "rel": "córka",
+    "wiek": 11,
+    "kol": "#DC143C",
+    "info": "Szkoła Podstawowa nr 120, klasa 5b",
+    "docs": [
+     [
+      "Paszport",
+      "ważny do 14.03.2027",
+      "warn"
+     ],
+     [
+      "mLegitymacja szkolna",
+      "ważna do 30.09.2027",
+      "ok"
+     ]
+    ],
+    "akcje": [
+     [
+      "Wyjazd do Tajlandii",
+      "Wyjazd na wakacje"
+     ]
+    ]
+   }
+  ],
+  "priv": {
+   "pesel": true,
+   "log": [
+    {
+     "id": "p1",
+     "kiedy": "Wczoraj, 22:14",
+     "kto": "Szybka Gotówka Online sp. z o.o.",
+     "typ": "alert",
+     "co": "Próba sprawdzenia PESEL przy wniosku o pożyczkę",
+     "dane": [
+      "PESEL"
+     ],
+     "jak": "Twój PESEL jest zastrzeżony, więc firma dostała odmowę i nie udzieli pożyczki.",
+     "zablok": 1
+    },
+    {
+     "id": "p2",
+     "kiedy": "14.10, 09:30",
+     "kto": "Leasing Centrum S.A.",
+     "typ": "firma",
+     "co": "Sprawdzenie danych przed odnowieniem OC Transita",
+     "dane": [
+      "Dane pojazdu EL 9W114"
+     ],
+     "jak": "Na podstawie umowy leasingu."
+    },
+    {
+     "id": "p3",
+     "kiedy": "05.10, 11:02",
+     "kto": "Urząd Skarbowy Łódź-Górna",
+     "typ": "urzad",
+     "co": "Aktualizacja adresu działalności",
+     "dane": [
+      "NIP",
+      "Adres firmy"
+     ],
+     "jak": "Automatycznie po zmianie wpisu w CEIDG."
+    },
+    {
+     "id": "p4",
+     "kiedy": "29.09, 13:15",
+     "kto": "Hurtownia Motoczęści, ul. Dąbrowskiego",
+     "typ": "ty",
+     "co": "Potwierdzenie danych przy założeniu konta firmowego",
+     "dane": [
+      "Imię i nazwisko",
+      "NIP"
+     ],
+     "jak": "Udostępniłeś dane kodem QR."
+    }
+   ],
+   "zgody": [
+    [
+     "Leasing Centrum S.A.",
+     "Dane Forda EL 9W114 do odnawiania polisy",
+     "do 30.06.2028"
+    ],
+    [
+     "Biuro Rachunkowe Liczydło",
+     "Dane do rozliczeń ZUS i PIT",
+     "do odwołania"
+    ]
+   ]
+  },
+  "skrzynka": [
+   {
+    "id": "m1",
+    "od": "ZUS Oddział w Łodzi",
+    "t": "Zawiadomienie o niedopłacie składki",
+    "kiedy": "16.10",
+    "nowe": 1,
+    "pilne": "Odpowiedź do 30.10",
+    "k": "praca",
+    "skrot": [
+     "Za wrzesień brakuje 118,40 zł składki zdrowotnej.",
+     "Możesz wyjaśnić różnicę albo dopłacić do 30.10.",
+     "Po tym terminie ZUS naliczy odsetki."
+    ],
+    "q": "Co jest w piśmie z ZUS?"
+   },
+   {
+    "id": "m2",
+    "od": "Urząd Skarbowy Łódź-Górna",
+    "t": "Korekta zeznania przyjęta",
+    "kiedy": "01.10",
+    "k": "podatki",
+    "skrot": [
+     "Korekta PIT za 2025 r. została przyjęta.",
+     "Zwrot 640 zł trafi na konto do 30.10."
+    ],
+    "q": "@toku:zwrot"
+   },
+   {
+    "id": "m3",
+    "od": "CEIDG",
+    "t": "Wpis zaktualizowany",
+    "kiedy": "06.10",
+    "k": "praca",
+    "skrot": [
+     "Nowy adres warsztatu: ul. Kurczaki 88, Łódź.",
+     "ZUS, urząd skarbowy i GUS dostali informację automatycznie."
+    ],
+    "q": "@toku:ceidg"
+   }
+  ],
+  "rcb": [
+   [
+    "Dziś, 05:45",
+    "IMGW: przymrozki",
+    "Woj. łódzkie. Temperatura przy gruncie do -3°C do 8:00. Uważaj na śliskie drogi.",
+    1
+   ],
+   [
+    "15.10, 12:20",
+    "Brak wody",
+    "Łódź, Górna: awaria wodociągu przy ul. Rzgowskiej, naprawa do 18:00. Beczkowozy przy pętli Chocianowice.",
+    0
+   ]
+  ]
+ },
+ "bozena": {
+  "id": "bozena",
+  "plec": "K",
+  "imie": "Bożena",
+  "nazwisko": "Kaczmarek",
+  "wolacz": "Bożeno",
+  "opis": "Szczecin, 61 lat, księgowa, opiekuje się mężem po operacji",
+  "docs": [
+   {
+    "id": "dowod",
+    "name": "mDowód",
+    "sub": "Dowód ważny do 22.11.2026",
+    "photo": 1,
+    "holder": "BOŻENA KACZMAREK",
+    "line": "PESEL 65031108426",
+    "f": [
+     [
+      "PESEL",
+      "65031108426"
+     ],
+     [
+      "Data urodzenia",
+      "11.03.1965"
+     ],
+     [
+      "Dowód osobisty",
+      "AYT 503318"
+     ],
+     [
+      "Dowód ważny do",
+      "22.11.2026"
+     ]
+    ],
+    "rows": [
+     [
+      "Imię",
+      "Bożena"
+     ],
+     [
+      "Nazwisko",
+      "Kaczmarek"
+     ],
+     [
+      "PESEL",
+      "65031108426"
+     ],
+     [
+      "Data urodzenia",
+      "11.03.1965"
+     ],
+     [
+      "Dowód osobisty",
+      "AYT 503318, ważny do 22.11.2026"
+     ]
+    ],
+    "alert": "Ważny jeszcze 35 dni"
+   },
+   {
+    "id": "pj",
+    "name": "mPrawo jazdy",
+    "sub": "Kat. B, bez punktów",
+    "photo": 1,
+    "holder": "BOŻENA KACZMAREK",
+    "line": "Kategoria B, nr 00930/86/3262",
+    "f": [
+     [
+      "Kategorie",
+      "B"
+     ],
+     [
+      "Ważne do",
+      "bezterminowo"
+     ],
+     [
+      "Nr blankietu",
+      "00930/86/3262"
+     ],
+     [
+      "Punkty karne",
+      "0"
+     ]
+    ],
+    "rows": [
+     [
+      "Numer blankietu",
+      "00930/86/3262"
+     ],
+     [
+      "Kategorie",
+      "B"
+     ],
+     [
+      "Wydane",
+      "04.09.1986"
+     ],
+     [
+      "Ważne do",
+      "bezterminowo"
+     ],
+     [
+      "Punkty karne",
+      "0"
+     ]
+    ]
+   },
+   {
+    "id": "auto",
+    "name": "Moje pojazdy",
+    "sub": "Hyundai i20, ZS 4417C",
+    "plate": "ZS 4417C",
+    "model": "Hyundai i20",
+    "kolor": "biały",
+    "holder": "HYUNDAI I20 1.2",
+    "who": "Hyundai i20 1.2",
+    "line": "OC do 08.08.2027, badanie do 30.10.2026",
+    "f": [
+     [
+      "OC do",
+      "08.08.2027"
+     ],
+     [
+      "Badanie do",
+      "30.10.2026"
+     ]
+    ],
+    "rows": [
+     [
+      "Pojazd",
+      "Hyundai i20 1.2, 2017"
+     ],
+     [
+      "Nr rejestracyjny",
+      "ZS 4417C"
+     ],
+     [
+      "Kolor",
+      "biały"
+     ],
+     [
+      "OC",
+      "TU Pomorze, do 08.08.2027"
+     ],
+     [
+      "Badanie techniczne",
+      "do 30.10.2026"
+     ],
+     [
+      "Ostatni odczyt licznika",
+      "64 380 km"
+     ]
+    ],
+    "alert": "Badanie za 12 dni"
+   }
+  ],
+  "tiles": [
+   {
+    "i": "id",
+    "h": "Dowód traci ważność 22.11",
+    "d": "Za 35 dni",
+    "k": "renew",
+    "u": 1,
+    "s": "Wniosek złożysz w aplikacji, w urzędzie zostawisz tylko odciski palców",
+    "q": "Wymień dowód, bo traci ważność"
+   },
+   {
+    "i": "car",
+    "h": "Badanie techniczne i20",
+    "d": "Do 30.10",
+    "k": "oc",
+    "u": 1,
+    "s": "Bez ważnego badania OC nie wypłaci odszkodowania w pełni",
+    "q": "Do kiedy jest ważne badanie auta?"
+   },
+   {
+    "i": "mail",
+    "h": "Pismo z ZUS o emeryturze",
+    "d": "Nowe pismo",
+    "k": "letter",
+    "s": "Stan konta i prognoza emerytury",
+    "q": "Prognoza emerytury"
+   },
+   {
+    "i": "coin",
+    "h": "Abonament parkingowy",
+    "d": "120 zł do 31.10",
+    "k": "pay",
+    "s": "Strefa Płatnego Parkowania, Pogodno",
+    "q": "Chcę zapłacić abonament parkingowy"
+   }
+  ],
+  "moje": {
+   "imie_nazwisko": "Bożena Kaczmarek",
+   "data_urodzenia": "11.03.1965",
+   "pesel": "65031108426",
+   "dowod": "AYT 503318, ważny do 22.11.2026",
+   "nr_dowodu": "AYT 503318",
+   "pelnoletnosc": "tak, ukończone 18 lat",
+   "prawo_jazdy": "kat. B, bezterminowe",
+   "pojazd": "Hyundai i20, ZS 4417C",
+   "pojazd_model": "Hyundai i20",
+   "pojazd_kolor": "biały",
+   "oc": "TU Pomorze, polisa PM 77 0412 9930",
+   "adres": "ul. Mazurska 14 m. 3, Szczecin"
+  },
+  "sugg": [],
+  "ask": {},
+  "dane": {
+   "urodz": "11.03.1965, Stargard",
+   "obyw": "polskie",
+   "stan": "zamężna",
+   "rodzice": "Wanda, Henryk",
+   "zamel": "ul. Mazurska 14 m. 3, 71-445 Szczecin",
+   "zamelOd": "20.11.1991",
+   "tel": "+48 605 ••• 117",
+   "mail": "b.kaczmarek@•••.pl",
+   "pasz": "brak"
+  },
+  "platnosci": [
+   [
+    "30.09",
+    "Abonament parkingowy, wrzesień",
+    "120,00 zł",
+    "EP/2026/6 990 281"
+   ],
+   [
+    "15.09",
+    "Podatek od nieruchomości, III rata",
+    "96,00 zł",
+    "EP/2026/6 802 774"
+   ]
+  ],
+  "sc": {
+   "urzad": "Urząd Miasta Szczecin, Biuro Obsługi Interesantów",
+   "miasto": "Szczecin",
+   "miejsce": "pl. Armii Krajowej 1, Szczecin",
+   "partner": "Zbigniew Kaczmarek",
+   "szpital": "Szpital Kliniczny nr 2 PUM, Szczecin",
+   "nazw": [
+    "Kaczmarek",
+    "Kaczmarek"
+   ],
+   "letter": {
+    "info": {
+     "icon": "mail",
+     "title": "Informacja o stanie konta ubezpieczonego",
+     "source": "e-Doręczenia, ZUS Oddział w Szczecinie, odebrane 12.10",
+     "body": "Na Twoim koncie jest <b>598 330 zł</b> zwaloryzowanych składek i 91 470 zł kapitału początkowego. Wiek emerytalny już osiągnęłaś, więc możesz złożyć wniosek w każdej chwili. Każdy kolejny rok pracy podnosi świadczenie średnio o 8 do 9 procent."
+    },
+    "after": "Pismo jest informacyjne, nic nie musisz robić. Prognozę dla różnych dat przejścia na emeryturę zobaczysz w usłudze Moja emerytura."
+   },
+   "oc": {
+    "title": "Hyundai i20, ZS 4417C",
+    "rows": [
+     [
+      "Badanie techniczne",
+      "do 30.10.2026"
+     ],
+     [
+      "Ubezpieczyciel",
+      "TU Pomorze"
+     ],
+     [
+      "OC ważne do",
+      "08.08.2027"
+     ]
+    ],
+    "note": "Badanie zrobisz w dowolnej stacji kontroli pojazdów. Wynik trafi do CEPiK sam, bez pieczątki w dowodzie rejestracyjnym.",
+    "remind": "26.10.2026"
+   },
+   "pay": [
+    {
+     "m": "abonament|parking",
+     "title": "Abonament parkingowy mieszkańca",
+     "source": "ePłatności, Zarząd Dróg i Transportu Miejskiego w Szczecinie",
+     "rows": [
+      [
+       "Strefa",
+       "Pogodno"
+      ],
+      [
+       "Okres",
+       "listopad 2026"
+      ],
+      [
+       "Kwota",
+       "120,00 zł"
+      ],
+      [
+       "Termin",
+       "31.10.2026"
+      ]
+     ],
+     "kwota": "120 zł"
+    }
+   ],
+   "punkty": {
+    "rows": [
+     [
+      "Punkty",
+      "0"
+     ],
+     [
+      "Limit",
+      "24 pkt"
+     ]
+    ],
+    "n": 0,
+    "note": "Nie masz punktów karnych."
+   }
+  },
+  "status": "Najważniejsze: nowy dowód przed 22.11 i badanie auta do 30.10.",
+  "toku": [
+   {
+    "id": "rehab",
+    "t": "Rehabilitacja Zbigniewa po operacji biodra",
+    "s": "NFZ, Zachodniopomorski Oddział",
+    "k": "zdrowie",
+    "eta": "Start 09.11",
+    "steps": [
+     [
+      "Skierowanie od ortopedy",
+      "02.10",
+      2
+     ],
+     [
+      "Kwalifikacja",
+      "09.10",
+      2
+     ],
+     [
+      "Termin: 09.11, Centrum Rehabilitacji Pogodno",
+      "potwierdzony",
+      1
+     ],
+     [
+      "Turnus 3 tygodnie",
+      "",
+      0
+     ]
+    ],
+    "note": "Masz upoważnienie do konta pacjenta Zbigniewa, więc powiadomienia o terminach przychodzą też do Ciebie."
+   },
+   {
+    "id": "ulga",
+    "t": "Zwrot za ulgę rehabilitacyjną",
+    "s": "Urząd Skarbowy Szczecin-Zachód",
+    "k": "podatki",
+    "eta": "Zwrot przyznany",
+    "steps": [
+     [
+      "Korekta PIT-37",
+      "11.09",
+      2
+     ],
+     [
+      "Decyzja",
+      "02.10",
+      2
+     ],
+     [
+      "Przelew 412 zł",
+      "do 23.10",
+      1
+     ]
+    ],
+    "note": "Ulga dotyczy wydatków na balkonik i dojazdy Zbigniewa na zabiegi."
+   }
+  ],
+  "os": [
+   [
+    "26.10.2026",
+    "Przypomnienie o badaniu i20",
+    "Zostały 4 dni",
+    "pojazd",
+    "Do kiedy jest ważne badanie auta?"
+   ],
+   [
+    "30.10.2026",
+    "Badanie techniczne i20",
+    "Stacja kontroli pojazdów",
+    "pojazd",
+    "Do kiedy jest ważne badanie auta?"
+   ],
+   [
+    "31.10.2026",
+    "Abonament parkingowy",
+    "Listopad, 120 zł",
+    "podatki",
+    "Chcę zapłacić abonament parkingowy"
+   ],
+   [
+    "09.11.2026",
+    "Rehabilitacja Zbigniewa",
+    "Centrum Rehabilitacji Pogodno, 8:00",
+    "zdrowie",
+    "@toku:rehab"
+   ],
+   [
+    "22.11.2026",
+    "Dowód osobisty traci ważność",
+    "Wniosek najlepiej złożyć już teraz",
+    "dokument",
+    "Wymień dowód, bo traci ważność"
+   ],
+   [
+    "11.03.2027",
+    "Możesz przejść na emeryturę",
+    "Wiek emerytalny osiągnięty, decyzja należy do Ciebie",
+    "praca",
+    "Prognoza emerytury"
+   ]
+  ],
+  "rodzina": [
+   {
+    "id": "zbigniew",
+    "imie": "Zbigniew",
+    "rel": "mąż, pod opieką",
+    "wiek": 66,
+    "kol": "#2563EB",
+    "info": "Po operacji biodra, masz upoważnienie do jego konta pacjenta",
+    "docs": [
+     [
+      "Recepty",
+      "2 aktywne",
+      "warn"
+     ],
+     [
+      "Rehabilitacja",
+      "od 09.11",
+      "prog"
+     ],
+     [
+      "Orzeczenie o niepełnosprawności",
+      "do 31.12.2027",
+      "ok"
+     ]
+    ],
+    "akcje": [
+     [
+      "Recepty Zbigniewa",
+      "Pokaż recepty"
+     ],
+     [
+      "Termin rehabilitacji",
+      "@toku:rehab"
+     ]
+    ]
+   },
+   {
+    "id": "agata",
+    "imie": "Agata",
+    "rel": "córka",
+    "wiek": 34,
+    "kol": "#DC143C",
+    "info": "Mieszka w Berlinie, ma dostęp do wspólnego kalendarza wizyt",
+    "docs": [],
+    "akcje": []
+   }
+  ],
+  "priv": {
+   "pesel": false,
+   "log": [
+    {
+     "id": "p1",
+     "kiedy": "Wczoraj, 10:12",
+     "kto": "Apteka Pod Lipami, al. Wojska Polskiego",
+     "typ": "ty",
+     "co": "Realizacja recepty Zbigniewa",
+     "dane": [
+      "Kod recepty",
+      "PESEL pacjenta"
+     ],
+     "jak": "Pokazałaś kod recepty w aplikacji."
+    },
+    {
+     "id": "p2",
+     "kiedy": "09.10, 11:40",
+     "kto": "Narodowy Fundusz Zdrowia",
+     "typ": "urzad",
+     "co": "Kwalifikacja do rehabilitacji Zbigniewa",
+     "dane": [
+      "Dane pacjenta",
+      "Upoważnienie"
+     ],
+     "jak": "Na podstawie skierowania od lekarza."
+    },
+    {
+     "id": "p3",
+     "kiedy": "12.10, 07:00",
+     "kto": "ZUS Oddział w Szczecinie",
+     "typ": "urzad",
+     "co": "Przygotowanie informacji o stanie konta",
+     "dane": [
+      "PESEL",
+      "Historia składek"
+     ],
+     "jak": "Coroczna informacja wysyłana automatycznie."
+    }
+   ],
+   "zgody": [
+    [
+     "Konto pacjenta: Zbigniew Kaczmarek",
+     "Wgląd w recepty, skierowania i wyniki",
+     "do odwołania"
+    ],
+    [
+     "Agata Kaczmarek",
+     "Wspólny kalendarz wizyt lekarskich",
+     "do odwołania"
+    ]
+   ]
+  },
+  "skrzynka": [
+   {
+    "id": "m1",
+    "od": "ZUS Oddział w Szczecinie",
+    "t": "Informacja o stanie konta",
+    "kiedy": "12.10",
+    "nowe": 1,
+    "k": "praca",
+    "skrot": [
+     "Na koncie masz 598 330 zł składek i 91 470 zł kapitału początkowego.",
+     "Możesz przejść na emeryturę w każdej chwili.",
+     "Każdy rok dłuższej pracy to wyższa emerytura."
+    ],
+    "q": "Prognoza emerytury"
+   },
+   {
+    "id": "m2",
+    "od": "Narodowy Fundusz Zdrowia",
+    "t": "Termin rehabilitacji Zbigniewa",
+    "kiedy": "09.10",
+    "k": "zdrowie",
+    "skrot": [
+     "Zbigniew zaczyna rehabilitację 09.11 o 8:00.",
+     "Turnus trwa 3 tygodnie, zabierz dokument tożsamości i skierowanie."
+    ],
+    "q": "@toku:rehab"
+   },
+   {
+    "id": "m3",
+    "od": "Urząd Skarbowy Szczecin-Zachód",
+    "t": "Zwrot za ulgę rehabilitacyjną",
+    "kiedy": "02.10",
+    "k": "podatki",
+    "skrot": [
+     "Korekta zeznania przyjęta.",
+     "412 zł wróci na konto do 23.10."
+    ],
+    "q": "@toku:ulga"
+   }
+  ],
+  "rcb": [
+   [
+    "Dziś, 08:10",
+    "IMGW: silny wiatr nad Zalewem",
+    "Szczecin i okolice. Porywy do 75 km/h do wieczora. Nie parkuj pod drzewami.",
+    1
+   ],
+   [
+    "14.10, 19:00",
+    "Wysoki stan Odry",
+    "Szczecin, Łasztownia: możliwe podtopienia nabrzeży do 16.10.",
+    0
+   ]
+  ]
+ },
+ "wiktor": {
+  "id": "wiktor",
+  "plec": "M",
+  "imie": "Wiktor",
+  "nazwisko": "Szulc",
+  "wolacz": "Wiktorze",
+  "opis": "Wrocław, 21 lat, student informatyki, prawo jazdy od lutego",
+  "docs": [
+   {
+    "id": "dowod",
+    "name": "mDowód",
+    "sub": "Dowód ważny do 30.07.2033",
+    "photo": 1,
+    "holder": "WIKTOR SZULC",
+    "line": "PESEL 05271804397",
+    "f": [
+     [
+      "PESEL",
+      "05271804397"
+     ],
+     [
+      "Data urodzenia",
+      "18.07.2005"
+     ],
+     [
+      "Dowód osobisty",
+      "DPL 774205"
+     ],
+     [
+      "Dowód ważny do",
+      "30.07.2033"
+     ]
+    ],
+    "rows": [
+     [
+      "Imię",
+      "Wiktor"
+     ],
+     [
+      "Nazwisko",
+      "Szulc"
+     ],
+     [
+      "PESEL",
+      "05271804397"
+     ],
+     [
+      "Data urodzenia",
+      "18.07.2005"
+     ],
+     [
+      "Dowód osobisty",
+      "DPL 774205, ważny do 30.07.2033"
+     ]
+    ]
+   },
+   {
+    "id": "leg",
+    "name": "mLegitymacja studencka",
+    "sub": "Ważna do 31.03.2027",
+    "photo": 1,
+    "holder": "WIKTOR SZULC",
+    "line": "Uniwersytet Wrocławski, nr albumu 341207",
+    "f": [
+     [
+      "Nr albumu",
+      "341207"
+     ],
+     [
+      "Ważna do",
+      "31.03.2027"
+     ],
+     [
+      "Uczelnia",
+      "UWr"
+     ],
+     [
+      "Ulga PKP",
+      "51%"
+     ]
+    ],
+    "rows": [
+     [
+      "Uczelnia",
+      "Uniwersytet Wrocławski"
+     ],
+     [
+      "Wydział",
+      "Matematyki i Informatyki"
+     ],
+     [
+      "Kierunek",
+      "informatyka, 3 rok"
+     ],
+     [
+      "Numer albumu",
+      "341207"
+     ],
+     [
+      "Ważna do",
+      "31.03.2027"
+     ]
+    ]
+   },
+   {
+    "id": "pj",
+    "name": "mPrawo jazdy",
+    "sub": "Kat. B, okres próbny, 2 pkt",
+    "alert": "2 z 20 pkt",
+    "photo": 1,
+    "holder": "WIKTOR SZULC",
+    "line": "Kategoria B, okres próbny do 06.02.2028",
+    "f": [
+     [
+      "Kategorie",
+      "B"
+     ],
+     [
+      "Okres próbny",
+      "do 06.02.2028"
+     ],
+     [
+      "Nr blankietu",
+      "01187/26/0264"
+     ],
+     [
+      "Punkty karne",
+      "2"
+     ]
+    ],
+    "rows": [
+     [
+      "Numer blankietu",
+      "01187/26/0264"
+     ],
+     [
+      "Kategorie",
+      "B"
+     ],
+     [
+      "Wydane",
+      "06.02.2026"
+     ],
+     [
+      "Okres próbny",
+      "do 06.02.2028"
+     ],
+     [
+      "Limit punktów",
+      "20 do 06.02.2027, potem 24"
+     ],
+     [
+      "Punkty karne",
+      "2"
+     ]
+    ]
+   },
+   {
+    "id": "auto",
+    "name": "Moje pojazdy",
+    "sub": "Toyota Yaris, OP 2K551",
+    "plate": "OP 2K551",
+    "model": "Toyota Yaris",
+    "kolor": "czerwony",
+    "holder": "TOYOTA YARIS 1.0",
+    "who": "Toyota Yaris 1.0",
+    "line": "OC do 05.03.2027, badanie do 11.02.2027",
+    "f": [
+     [
+      "OC do",
+      "05.03.2027"
+     ],
+     [
+      "Badanie do",
+      "11.02.2027"
+     ]
+    ],
+    "rows": [
+     [
+      "Pojazd",
+      "Toyota Yaris 1.0, 2009"
+     ],
+     [
+      "Nr rejestracyjny",
+      "OP 2K551"
+     ],
+     [
+      "Kolor",
+      "czerwony"
+     ],
+     [
+      "OC",
+      "TU Odra, do 05.03.2027"
+     ],
+     [
+      "Badanie techniczne",
+      "do 11.02.2027"
+     ],
+     [
+      "Ostatni odczyt licznika",
+      "198 460 km"
+     ]
+    ]
+   }
+  ],
+  "tiles": [
+   {
+    "i": "coin",
+    "h": "Mandat za brak świateł",
+    "d": "100 zł do 23.10",
+    "k": "pay",
+    "u": 1,
+    "s": "Jazda bez świateł mijania, 2 punkty karne",
+    "q": "Zapłać mandat"
+   },
+   {
+    "i": "clock",
+    "h": "Punkty karne: 2 z 20",
+    "d": "Limit 20 pkt do 06.02.2027",
+    "k": "punkty",
+    "u": 1,
+    "s": "W pierwszym roku po egzaminie limit jest niższy",
+    "q": "Stan punktów karnych"
+   },
+   {
+    "i": "mail",
+    "h": "Zwrot podatku",
+    "d": "Decyzja z 15.10",
+    "k": "letter",
+    "s": "312 zł z urzędu skarbowego",
+    "q": "Co jest w decyzji o zwrocie podatku?"
+   },
+   {
+    "i": "doc",
+    "h": "Głosowanie we Wrocławiu",
+    "d": "Wybory 2027",
+    "k": "glos",
+    "s": "Mieszkasz we Wrocławiu, a meldunek masz w Opolu",
+    "q": "Jak zagłosować we Wrocławiu?"
+   }
+  ],
+  "moje": {
+   "imie_nazwisko": "Wiktor Szulc",
+   "data_urodzenia": "18.07.2005",
+   "pesel": "05271804397",
+   "dowod": "DPL 774205, ważny do 30.07.2033",
+   "nr_dowodu": "DPL 774205",
+   "pelnoletnosc": "tak, ukończone 18 lat",
+   "prawo_jazdy": "kat. B, okres próbny do 06.02.2028",
+   "pojazd": "Toyota Yaris, OP 2K551",
+   "pojazd_model": "Toyota Yaris",
+   "pojazd_kolor": "czerwony",
+   "oc": "TU Odra, polisa OD/26/553 019",
+   "adres": "ul. Grochowa 7, Opole"
+  },
+  "sugg": [],
+  "ask": {},
+  "dane": {
+   "urodz": "18.07.2005, Opole",
+   "obyw": "polskie",
+   "stan": "kawaler",
+   "rodzice": "Iwona, Marek",
+   "zamel": "ul. Grochowa 7, 45-301 Opole",
+   "zamelOd": "18.07.2005",
+   "tel": "+48 733 ••• 590",
+   "mail": "wiktor.szulc@•••.edu.pl",
+   "pasz": "brak"
+  },
+  "platnosci": [
+   [
+    "03.10",
+    "Opłata za miejsce w akademiku, październik",
+    "690,00 zł",
+    "EP/2026/7 205 663"
+   ],
+   [
+    "08.02",
+    "Opłata za wydanie prawa jazdy",
+    "100,50 zł",
+    "EP/2026/1 044 318"
+   ]
+  ],
+  "sc": {
+   "urzad": "Urząd Miejski Wrocławia, Centrum Obsługi Mieszkańca",
+   "miasto": "Wrocław",
+   "miejsce": "ul. Bezpieczna 2, Wrocław",
+   "partner": "",
+   "szpital": "Uniwersytecki Szpital Kliniczny, Wrocław",
+   "nazw": [
+    "Szulc",
+    "Szulc"
+   ],
+   "meldunek": "Opole",
+   "letter": {
+    "info": {
+     "icon": "mail",
+     "title": "Decyzja o zwrocie nadpłaty",
+     "source": "e-Doręczenia, Urząd Skarbowy Wrocław-Krzyki, odebrane 15.10",
+     "body": "Pracodawca pobierał zaliczki na podatek, choć do 26 roku życia przychód z umowy zlecenia jest zwolniony do limitu. Urząd zwraca Ci <b>312 zł</b>."
+    },
+    "after": "Decyzja jest korzystna, nic nie musisz robić. Pieniądze trafią na konto podane w zeznaniu do 30.10."
+   },
+   "oc": {
+    "title": "OC: Toyota Yaris, OP 2K551",
+    "rows": [
+     [
+      "Ubezpieczyciel",
+      "TU Odra"
+     ],
+     [
+      "Koniec okresu",
+      "05.03.2027"
+     ],
+     [
+      "Badanie techniczne",
+      "do 11.02.2027"
+     ]
+    ],
+    "note": "Jeśli nie wypowiesz umowy, OC przedłuży się automatycznie na następny rok.",
+    "remind": "26.02.2027"
+   },
+   "pay": [
+    {
+     "m": "mandat",
+     "title": "Mandat karny kredytowany",
+     "source": "ePłatności, Komenda Miejska Policji we Wrocławiu",
+     "rows": [
+      [
+       "Wykroczenie",
+       "jazda bez świateł mijania, 09.10.2026"
+      ],
+      [
+       "Kwota",
+       "100,00 zł"
+      ],
+      [
+       "Termin",
+       "23.10.2026"
+      ],
+      [
+       "Płatność",
+       "BLIK"
+      ]
+     ],
+     "kwota": "100 zł"
+    }
+   ],
+   "punkty": {
+    "rows": [
+     [
+      "Wykroczenie",
+      "jazda bez świateł mijania, 09.10.2026"
+     ],
+     [
+      "Punkty",
+      "2"
+     ],
+     [
+      "Twój limit",
+      "20 pkt do 06.02.2027, potem 24 pkt"
+     ],
+     [
+      "Wygasają",
+      "rok od zapłaty mandatu"
+     ]
+    ],
+    "n": 2,
+    "note": "W pierwszym roku po egzaminie przekroczenie 20 pkt oznacza cofnięcie uprawnień i ponowny egzamin.",
+    "wyk": "Jazda bez włączonych świateł mijania",
+    "data": "09.10.2026",
+    "wyg": "09.10.2027",
+    "gdzie": "ul. Legnicka, Wrocław",
+    "probny": "do 06.02.2028",
+    "limit20": "do 06.02.2027"
+   }
+  },
+  "status": "Do zapłaty mandat, poza tym spokojnie.",
+  "toku": [
+   {
+    "id": "akad",
+    "t": "Miejsce w akademiku",
+    "s": "Uniwersytet Wrocławski",
+    "k": "nauka",
+    "eta": "Przyznane",
+    "steps": [
+     [
+      "Wniosek",
+      "02.09",
+      2
+     ],
+     [
+      "Przydział: DS Kredka, pokój 412",
+      "20.09",
+      2
+     ],
+     [
+      "Umowa podpisana PIN-em",
+      "28.09",
+      2
+     ]
+    ],
+    "note": "Opłata za miesiąc to 690 zł, płatna do 10. dnia miesiąca."
+   },
+   {
+    "id": "obw",
+    "t": "Głosowanie we Wrocławiu",
+    "s": "Urząd Miejski Wrocławia",
+    "k": "wybory",
+    "eta": "Do złożenia",
+    "steps": [
+     [
+      "Wniosek o wpis do rejestru wyborców",
+      "do zrobienia",
+      1
+     ],
+     [
+      "Decyzja urzędu",
+      "do 3 dni",
+      0
+     ],
+     [
+      "Nowy obwód głosowania",
+      "",
+      0
+     ]
+    ],
+    "note": "Meldunek w Opolu zostaje bez zmian. Zmienia się tylko miejsce, w którym głosujesz."
+   }
+  ],
+  "os": [
+   [
+    "23.10.2026",
+    "Termin zapłaty mandatu",
+    "100 zł, BLIK",
+    "pojazd",
+    "Zapłać mandat"
+   ],
+   [
+    "30.10.2026",
+    "Zwrot podatku",
+    "312 zł na konto",
+    "podatki",
+    "Co jest w decyzji o zwrocie podatku?"
+   ],
+   [
+    "10.11.2026",
+    "Opłata za akademik",
+    "Listopad, 690 zł",
+    "nauka",
+    "@toku:akad"
+   ],
+   [
+    "06.02.2027",
+    "Koniec limitu 20 pkt",
+    "Od tego dnia limit to 24 pkt",
+    "pojazd",
+    "Stan punktów karnych"
+   ],
+   [
+    "11.02.2027",
+    "Badanie techniczne Yarisa",
+    "Stacja kontroli pojazdów",
+    "pojazd",
+    "Do kiedy jest ważne badanie auta?"
+   ],
+   [
+    "31.03.2027",
+    "Przedłużenie legitymacji",
+    "Dziekanat przedłuży ją w systemie",
+    "nauka",
+    "Gdzie mam zniżkę na pociąg z legitymacją?"
+   ]
+  ],
+  "rodzina": [],
+  "priv": {
+   "pesel": false,
+   "log": [
+    {
+     "id": "p1",
+     "kiedy": "Wczoraj, 23:40",
+     "kto": "Klub Akademia, ul. Kuźnicza",
+     "typ": "ty",
+     "co": "Potwierdzenie pełnoletności przy wejściu",
+     "dane": [
+      "Pełnoletność",
+      "Zdjęcie"
+     ],
+     "jak": "Udostępnianie minimalne. Klub nie zobaczył imienia ani PESEL."
+    },
+    {
+     "id": "p2",
+     "kiedy": "09.10, 21:15",
+     "kto": "Komenda Miejska Policji we Wrocławiu",
+     "typ": "urzad",
+     "co": "Kontrola drogowa, ul. Legnicka",
+     "dane": [
+      "Prawo jazdy",
+      "Pojazd OP 2K551"
+     ],
+     "jak": "Funkcjonariusz sprawdził dane w CEPiK podczas kontroli."
+    },
+    {
+     "id": "p3",
+     "kiedy": "02.10, 14:00",
+     "kto": "Hulajnogi Miejskie sp. z o.o.",
+     "typ": "firma",
+     "co": "Weryfikacja wieku przy rejestracji konta",
+     "dane": [
+      "Data urodzenia"
+     ],
+     "jak": "Zgoda udzielona w aplikacji wypożyczalni."
+    }
+   ],
+   "zgody": [
+    [
+     "Uniwersytet Wrocławski",
+     "Dane do legitymacji i stypendiów",
+     "do 31.03.2027"
+    ],
+    [
+     "Hulajnogi Miejskie sp. z o.o.",
+     "Potwierdzenie wieku",
+     "do odwołania"
+    ]
+   ]
+  },
+  "skrzynka": [
+   {
+    "id": "m1",
+    "od": "Urząd Skarbowy Wrocław-Krzyki",
+    "t": "Decyzja o zwrocie nadpłaty",
+    "kiedy": "15.10",
+    "nowe": 1,
+    "k": "podatki",
+    "skrot": [
+     "Urząd zwraca Ci 312 zł podatku.",
+     "Do 26 roku życia przychód ze zlecenia jest zwolniony do limitu.",
+     "Pieniądze przyjdą do 30.10."
+    ],
+    "q": "Co jest w decyzji o zwrocie podatku?"
+   },
+   {
+    "id": "m2",
+    "od": "Komenda Miejska Policji we Wrocławiu",
+    "t": "Mandat karny kredytowany",
+    "kiedy": "09.10",
+    "k": "pojazd",
+    "skrot": [
+     "100 zł za jazdę bez świateł mijania.",
+     "Zapłać do 23.10, możesz to zrobić w aplikacji."
+    ],
+    "q": "Zapłać mandat"
+   }
+  ],
+  "rcb": [
+   [
+    "Dziś, 06:40",
+    "IMGW: intensywny deszcz",
+    "Wrocław. Do 30 mm deszczu do 20:00. Możliwe utrudnienia na Legnickiej i Grabiszyńskiej.",
+    1
+   ],
+   [
+    "12.10, 16:30",
+    "Utrudnienia w ruchu",
+    "Wrocław: zamknięty most Pomorski do 31.10.",
+    0
+   ]
+  ]
+ }
+}
